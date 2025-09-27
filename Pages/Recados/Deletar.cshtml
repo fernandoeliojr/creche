@@ -1,0 +1,39 @@
+@page
+@model Creche.Pages_Recados.DeletarModel
+
+@{
+    ViewData["Title"] = "Deletar";
+}
+
+<h1>Deletar Recados</h1>
+
+<h3>Tem certeza que deseja excluir?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Recados.DataRecado)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Recados.DataRecado)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Recados.DescricaoRecado)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Recados.DescricaoRecado)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Recados.Profissional)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Recados.Profissional.Cargo)
+        </dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="Recados.Id" />
+        <input type="submit" value="Deletar" class="btn btn-danger" /> |
+        <a asp-page="./Index">Voltar para Lista</a>
+    </form>
+</div>

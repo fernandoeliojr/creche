@@ -1,0 +1,44 @@
+@page
+@model Creche.Pages_Turmas.IndexModel
+
+@{
+    ViewData["Title"] = "Turmas";
+}
+
+<h2 class="text-center py-5">Turmas </h2>
+
+
+<table class="table table-striped table-bordered table-hover">
+    <thead>
+        <tr>
+            <th scope="col">
+                @Html.DisplayNameFor(model => model.Turmas[0].Descricao)
+            </th>
+            <th scope="col">
+                @Html.DisplayNameFor(model => model.Turmas[0].ProfissinalId)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Turmas) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Descricao)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ProfissinalId)
+            </td>
+            <td class="col-md-3 text-center">
+                <a asp-page="./Editar" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Editar</a>
+                <a asp-page="./Detalhes" asp-route-id="@item.Id" class="btn btn-info btn-sm" >Detalhes</a>
+                <a asp-page="./Deletar" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Deletar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+<section class="text-end">
+    <a asp-page="./Criar" class="btn btn-primary">Criar Turma</a>
+    <a class="btn btn-secondary" asp-page="/Index">Voltar para Inicio</a>
+</section>

@@ -1,0 +1,52 @@
+@page
+@model Creche.Pages_Materiais.EditarModel
+
+@{
+    ViewData["Title"] = "Editar";
+}
+
+<h2>Editar Materiais</h2>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Materiais.Id" />
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Materiais.Descricao" class="control-label fw-bold"></label>
+                <input asp-for="Materiais.Descricao" class="form-control" />
+                <span asp-validation-for="Materiais.Descricao" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                
+                <label asp-for="Materiais.AlunoId" class="control-label fw-bold"></label>
+                <select asp-for="Materiais.AlunoId" class="form-control" asp-items="ViewBag.Aluno"></select>
+                <span asp-validation-for="Materiais.AlunoId" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                
+                <label asp-for="Materiais.DataEntrega" class="control-label fw-bold"></label>
+                <input asp-for="Materiais.DataEntrega" class="form-control" />
+                <span asp-validation-for="Materiais.DataEntrega" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Materiais.DataDevolucao" class="control-label fw-bold"></label>
+                <input asp-for="Materiais.DataDevolucao" class="form-control" />
+                <span asp-validation-for="Materiais.DataDevolucao" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2 form-check">
+                <span class="text-danger"> *</span>
+                <label class="form-check-label fw-bold">
+                    <input class="form-check-input" asp-for="Materiais.Entregue" /> @Html.DisplayNameFor(model => model.Materiais.Entregue)
+                </label>
+            </div>
+            <div class="form-group text-end">
+                <input type="submit" value="Salvar" class="btn btn-primary" />
+                <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+            </div>
+        </form>
+    </div>
+</div>

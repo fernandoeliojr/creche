@@ -1,0 +1,54 @@
+@page
+@model Creche.Pages_Alunos.DetalheModel
+
+@{
+    ViewData["Title"] = "Detalhe";
+}
+
+<h2>Detalhes do Aluno</h2>
+
+<div>
+    <hr />
+    <dl class="row col-md-12">
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Nome)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Alunos.Nome)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.DataNascimento)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Alunos.DataNascimento)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Responsavel)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Alunos.Responsavel)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.TelefoneResponsavel)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Alunos.TelefoneResponsavel)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Endereco)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Alunos.Endereco)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Ativo)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Alunos.Ativo)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a class="btn btn-primary" asp-page="./Editar" asp-route-id="@Model.Alunos.Id">Editar</a>
+    <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+</div>

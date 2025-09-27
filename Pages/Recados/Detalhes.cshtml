@@ -1,0 +1,36 @@
+@page
+@model Creche.Pages_Recados.DetalhesModel
+
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<h2>Detalhes Recados</h2>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Recados.DataRecado)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Recados.DataRecado)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Recados.DescricaoRecado)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Recados.DescricaoRecado)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Recados.Profissional)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Recados.Profissional.Nome)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a class="btn btn-primary" asp-page="./Editar" asp-route-id="@Model.Recados.Id">Editar</a>
+    <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+</div>

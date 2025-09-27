@@ -1,0 +1,45 @@
+@page
+@model Creche.Pages_Profissionais.EditarModel
+
+@{
+    ViewData["Title"] = "Editar";
+}
+
+<h2>Editar Profissionais</h2>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Profissionais.Id" />
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Profissionais.Nome" class="control-label fw-bold"></label>
+                <input asp-for="Profissionais.Nome" class="form-control" />
+                <span asp-validation-for="Profissionais.Nome" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Profissionais.Cargo" class="control-label fw-bold"></label>
+                <input asp-for="Profissionais.Cargo" class="form-control" />
+                <span asp-validation-for="Profissionais.Cargo" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Profissionais.Email" class="control-label fw-bold"></label>
+                <input asp-for="Profissionais.Email" class="form-control" />
+                <span asp-validation-for="Profissionais.Email" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                <label asp-for="Profissionais.Telefone" class="control-label fw-bold"></label>
+                <input asp-for="Profissionais.Telefone" class="form-control" />
+                <span asp-validation-for="Profissionais.Telefone" class="text-danger"></span>
+            </div>
+            <div class="form-group text-end">
+                <input type="submit" value="Salvar" class="btn btn-primary" />
+                <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+            </div>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,57 @@
+@page
+@model Creche.Pages_Alunos.DeletarModel
+
+@{
+    ViewData["Title"] = "Deletar";
+}
+
+<h2>Deletar Alunos</h2>
+
+<h4>Tem certeza que deseja excluir?</h4>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Nome)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Alunos.Nome)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.DataNascimento)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Alunos.DataNascimento)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Responsavel)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Alunos.Responsavel)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.TelefoneResponsavel)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Alunos.TelefoneResponsavel)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Endereco)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Alunos.Endereco)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Alunos.Ativo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Alunos.Ativo)
+        </dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="Alunos.Id" />
+        <input type="submit" value="Deletar" class="btn btn-danger" />
+        <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+    </form>
+</div>

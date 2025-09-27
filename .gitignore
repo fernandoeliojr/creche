@@ -1,0 +1,10 @@
+ Credenciais que não devem ser versionadas
+appsettings.Development.json
+connectionString.config
+config/database.php
+
+# Arquivos de Build/Cache
+/bin/
+/obj/
+.vscode/
+*.log

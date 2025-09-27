@@ -1,0 +1,48 @@
+@page
+@model Creche.Pages_Materiais.DetalhesModel
+
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<h2>Detalhes Materiais</h2>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Materiais.Descricao)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Materiais.Descricao)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Materiais.Aluno)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Materiais.Aluno.Nome)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Materiais.DataEntrega)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Materiais.DataEntrega)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Materiais.DataDevolucao)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Materiais.DataDevolucao)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Materiais.Entregue)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Materiais.Entregue)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a class="btn btn-primary" asp-page="./Editar" asp-route-id="@Model.Materiais.Id">Editar</a>
+    <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+</div>

@@ -1,0 +1,36 @@
+@page
+@model Creche.Pages_Atividades.DetalhesModel
+
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<h2>Detalhes Atividades</h2>
+
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Atividades.Descricao)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Atividades.Descricao)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Atividades.Profissional)
+        </dt>   
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Atividades.Profissional.Nome)
+        </dd>
+        <dt class="col-sm-2 py-2">
+            @Html.DisplayNameFor(model => model.Atividades.Data)
+        </dt>
+        <dd class="col-sm-10 py-2">
+            @Html.DisplayFor(model => model.Atividades.Data)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a class="btn btn-primary" asp-page="./Editar" asp-route-id="@Model.Atividades.Id">Editar</a>
+    <a class="btn btn-secondary" asp-page="./Index">Voltar para Lista</a>
+</div>

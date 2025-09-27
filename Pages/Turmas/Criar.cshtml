@@ -1,0 +1,36 @@
+@page
+@model Creche.Pages_Turmas.CriarModel
+
+@{
+    ViewData["Title"] = "Criar";
+}
+
+<h2>Criar Turmas</h2>
+<div class="alert alert-info">
+    <strong>Importante!</strong> Os campos marcados com <span class="text-danger">*</span> são obrigatórios.
+</div>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Turmas.Descricao" class="control-label fw-bold"></label>
+                <input asp-for="Turmas.Descricao" class="form-control" />
+                <span asp-validation-for="Turmas.Descricao" class="text-danger"></span>
+            </div>
+            <div class="form-group py-2">
+                <span class="text-danger">*</span>
+                <label asp-for="Turmas.ProfissinalId" class="control-label fw-bold"></label>
+                <input asp-for="Turmas.ProfissinalId" class="form-control" />
+                <span asp-validation-for="Turmas.ProfissinalId" class="text-danger"></span>
+            </div>
+            <div class="form-group text-end py-2">
+                <input type="submit" value="Criar" class="btn btn-primary" />
+                <a class="btn btn-secondary" asp-page="Index">Voltar para Lista</a>
+            </div>
+        </form>
+    </div>
+</div>
